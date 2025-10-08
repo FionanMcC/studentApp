@@ -1,13 +1,15 @@
 package atu.ie;
 
 import java.util.Scanner;
+import java.util.List;
+import java.util.ArrayList;
 
-public class StudentaApp {
+public class StudentApp {
     public static void main(String[] args) {
         int count = 0;
         Scanner sc = new Scanner(System.in);
-        List<Student> studentsLists = new ArrayLists<Students>();
-        Student student1;
+        List<Student> studentsLists = new ArrayList<Student>();
+        Student student1 = new Student();
 
         System.out.println("Please enter the amount of students: ");
         int totalStudents = sc.nextInt();
@@ -30,11 +32,11 @@ public class StudentaApp {
             count++;
         }
         // 2.Create a default student with no details
-        Student student1 = new Student();
+        student1 = new Student();
         //How do you populate the student
 
         for(Student student : studentsLists){
-            System.out.println("Name:" + student.getName() + " Email: " + student.getEmail() +  " StudentId: " + student.getstudentId());
+            System.out.println("Name:" + student.getName() + " Email: " + student.getEmail() +  " StudentId: " + student.getStudentId());
         }
         //For the second student repeat the three steps
 
