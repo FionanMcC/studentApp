@@ -6,7 +6,7 @@ import java.util.List;
 
 public class StudentApp {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);        //Creates a Scanner object named sc that reads input from the keyboard (System.in)
+        Scanner sc = new Scanner(System.in);            //Creates a Scanner object named sc that reads input from the keyboard (System.in)
         List<Student> studentsList = new ArrayList<>(); //Creates an ArrayList to store Student objects
 
         System.out.print("Enter number of students: ");
@@ -14,13 +14,13 @@ public class StudentApp {
         sc.nextLine();
 
         for (int i = 0; i < totalStudents; i++) {
-            System.out.println("\n--- Student " + (i + 1) + " ---"); //adds 1 to teh value of 'i' when printed
+            System.out.println("\n--- Student " + (i + 1) + " ---"); //adds 1 to the value of 'i' when printed
 
             System.out.print("Enter name: ");
             String name = sc.nextLine();
 
-            String email; //Declares a variable
-            while (true) {
+            String email;                                   //Declares a variable
+            while (true) {                                  //This while is checking for duplicate emails.
                 System.out.print("Enter email: ");
                 email = sc.nextLine().trim().toLowerCase();
 
@@ -58,5 +58,7 @@ public class StudentApp {
         }
 
         sc.close();
+        //
+         //
     }
 }
