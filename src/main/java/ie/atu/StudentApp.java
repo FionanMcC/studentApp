@@ -37,10 +37,10 @@ public class StudentApp {
             do {                    //prompts for email until unique
                 System.out.print("Student's email: ");
                 email = sc.nextLine();
-                if (!Student.uniqueEmail(email, students)) {
+                if (!Student.emailExists(email, students)) {
                     System.out.println("Email already in use, please enter alternative email. ");
                 }
-            } while (!Student.uniqueEmail(email, students));
+            } while (!Student.emailExists(email, students));
 
             System.out.print("Name of Students course: ");
             String course = sc.nextLine();

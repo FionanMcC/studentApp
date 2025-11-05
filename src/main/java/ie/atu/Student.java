@@ -1,8 +1,6 @@
 package ie.atu;
 
-import java.io.BufferedReader;
-import java.io.FileReader;
-import java.io.IOException;
+
 import java.util.ArrayList;
 
 public class Student {
@@ -10,14 +8,14 @@ public class Student {
     String email;
     String course;
 
-    //default constructor
-    Student(){
+
+    Student(){          //Default Constructor
         name = "not set";
         email = "not set";
         course = "not set";
     }
 
-    //setters
+    //Setter
     void setName(String name){
         this.name = name;
     }
@@ -28,7 +26,7 @@ public class Student {
         this.course = course;
     }
 
-    //getters
+    //Getter
     String getName(){
         return name;
     }
@@ -39,8 +37,8 @@ public class Student {
         return course;
     }
 
-    //check for unique email
-    static boolean uniqueEmail(String email, ArrayList<Student> students) {
+    //Checking if email is already in use
+    static boolean emailExists(String email, ArrayList<Student> students) {
         for (Student s : students) {
             if (s.getEmail().equalsIgnoreCase(email)) {
                 return false;
